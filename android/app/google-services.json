@@ -1,0 +1,113 @@
+{
+  "project_info": {
+    "project_number": "717643294974",
+    "project_id": "thiqa-3bcd6",
+    "storage_bucket": "thiqa-3bcd6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717643294974:android:e5fd70f6b9fe926a3fddaf",
+        "android_client_info": {
+          "package_name": "com.example.thiqa"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "717643294974-3vs93licbcdf9qepvcvo2pjmqt2vo9gp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZcGaEiYny48MHkYSvZj9qbdCcUNXp0d4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "717643294974-3vs93licbcdf9qepvcvo2pjmqt2vo9gp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717643294974:android:8efbe7a2efe1eddc3fddaf",
+        "android_client_info": {
+          "package_name": "com.organization.thiqa"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "717643294974-esis22mtie0dvdvir88e2jd4dqdjf96h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.organization.thiqa",
+            "certificate_hash": "1fbfd8cacb529c3a9dec24784449cc51012b3177"
+          }
+        },
+        {
+          "client_id": "717643294974-3vs93licbcdf9qepvcvo2pjmqt2vo9gp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZcGaEiYny48MHkYSvZj9qbdCcUNXp0d4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "717643294974-3vs93licbcdf9qepvcvo2pjmqt2vo9gp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717643294974:android:8ffbdbb91e9caf403fddaf",
+        "android_client_info": {
+          "package_name": "com.thiqa.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "717643294974-sidmisff8kdk8a5a6tkftc9rg69q053g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.thiqa.app",
+            "certificate_hash": "1fbfd8cacb529c3a9dec24784449cc51012b3177"
+          }
+        },
+        {
+          "client_id": "717643294974-3vs93licbcdf9qepvcvo2pjmqt2vo9gp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZcGaEiYny48MHkYSvZj9qbdCcUNXp0d4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "717643294974-3vs93licbcdf9qepvcvo2pjmqt2vo9gp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
